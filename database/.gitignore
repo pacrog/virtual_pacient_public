@@ -1,0 +1,25 @@
+# Backups
+backups/
+*.db.bak
+*_backup_*.db
+vidal_drugs_before_*.db
+
+# Reports and documentation
+*_REPORT.md
+*_SUMMARY.md
+*_CHANGELOG.md
+SESSION_*.md
+CONTRAINDICATIONS_LIMITATION.md
+FINAL_*.md
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+temp/
+.DS_Store
+
+*.db
+!vidal_drugs.db
+!schema.sql

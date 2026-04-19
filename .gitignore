@@ -1,0 +1,68 @@
+# Environment & secrets
+.env
+*.secret
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude Code config
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+nul
+__MACOSX/
+
+# Logs
+logs/
+*.log
+
+# FAISS cache (regenerated)
+rag/data/faiss_cache/
+
+# Database backups
+database/backups/
+
+# SQLite WAL/SHM (lock files)
+*.db-shm
+*.db-wal
+
+# Local SQLite databases (except vidal_drugs.db tracked explicitly)
+data/*.db
+
+# Pip artefacts
+=*
+
+# Session data
+data/sessions/
+
+# Scraping intermediate data (regeneratable)
+data/otc_enriched.json
+data/otc_normalized.json
+data/eapteka_product_ids.json
+data/eapteka_scrape_checkpoint.json
+data/eapteka_checkpoint.json
+data/vidal_discover_checkpoint.json
+
+# Temporary files
+tmp_*.txt
+*.tmp

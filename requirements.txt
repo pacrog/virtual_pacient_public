@@ -1,0 +1,45 @@
+# =============================================================================
+# MIPT Virtual Patient — unified requirements
+# =============================================================================
+
+# --- Telegram bot (aiogram 3.x) ---
+aiogram>=3.2.0,<4.0.0
+aiohttp>=3.9.0
+
+# --- Web framework (FastAPI backend) ---
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+httpx>=0.25.0
+
+# --- RAG pipeline ---
+sentence-transformers>=2.2.2
+faiss-cpu>=1.7.4
+numpy>=1.24.0
+torch>=2.0.0
+
+# --- Database & models ---
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+# SQLite встроен в Python
+
+# --- Audio ---
+pydub>=0.25.1
+
+# --- Speech recognition ---
+faster-whisper>=1.0.0
+
+# --- Streamlit UI ---
+streamlit>=1.32.0
+plotly>=5.0.0
+pandas>=1.5.0
+
+# --- Utilities ---
+python-dotenv>=1.0.0
+
+# --- Testing ---
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.0.0
+
+# --- Linting ---
+ruff>=0.1.0

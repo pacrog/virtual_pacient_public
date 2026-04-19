@@ -1,0 +1,22 @@
+[project]
+name = "mipt-virtual-patient"
+version = "0.2.0"
+description = "Telegram-бот тренажёр для фармацевтов — виртуальный пациент"
+requires-python = ">=3.8"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+markers = [
+    "unit: unit tests (no external dependencies)",
+    "integration: integration tests (require DB)",
+    "e2e: end-to-end tests (require LLM API)",
+]
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py38"
